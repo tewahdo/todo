@@ -1,0 +1,40 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.container {
+  background: white;
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+input {
+  padding: 5px;
+  width: 70%;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+  padding: 8px;
+  margin-top: 5px;
+  background: #420ddf;
+  display: flex;
+  justify-content: space-between;
+}
